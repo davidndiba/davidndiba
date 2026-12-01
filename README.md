@@ -15,7 +15,6 @@ Full stack developer who cut his teeth on frontend — now building fintech tool
 - 🏦 Building fintech backoffice tooling (loan management + merchant portal) as a mid-level front-end dev
 - 🤖 Shipped an AI QA agent (Playwright + Claude orchestration) that tests web apps before they reach clients
 - 🖥️ Leveling up into infra/DevOps — AWS, CI/CD, server security
-- 🎨 Run **Deepy Creations** — a freelance studio building sites/systems for small businesses
 - 🌱 Into game dev and the Kenyan creative economy on the side
 
 ### 🛠️ Tech Stack
@@ -40,7 +39,7 @@ Full stack developer who cut his teeth on frontend — now building fintech tool
 - **Pegg Entertainment Africa** — streaming platform, React/TS/Vite, Paystack pay-per-view → [peggentertainment.africa](https://peggentertainment.africa)
 - **karibuschools.com** — WordPress site, managed end-to-end → [karibuschools.com](https://karibuschools.com)
 - Fintech backoffice & merchant portal modules (proprietary, private repos)
-- Freelance builds via Deepy Creations for local garages & an accounting firm (in progress)
+- Independent client builds for local garages & an accounting firm (in progress)
 
 ### 📊 Stats
 
