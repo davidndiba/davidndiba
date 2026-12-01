@@ -2,19 +2,19 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Full+Stack+Software+Developer;Mid-Level+Front-End+Dev+%40+Microvision+Innovations;React+%2B+TypeScript+%2B+UmiJS+Max+%2B+Ant+Design+Pro;Building+AI+agents+on+the+side;Nakuru%2C+Kenya+%F0%9F%87%B0%F0%9F%87%AA" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Full+Stack+Software+Developer;Mid-Level+Front-End+Developer;React+%2B+TypeScript+%2B+UmiJS+Max+%2B+Ant+Design+Pro;Building+AI+agents+on+the+side;Nakuru+%26+Nairobi%2C+Kenya+%F0%9F%87%B0%F0%9F%87%AA" alt="Typing SVG" />
   </a>
 </p>
 
 ### 👋 About
 
-Full stack software developer. Currently a **mid-level front-end developer** at **Microvision Innovations** — three years in, past the beginner stage, working toward lead/senior.
+Full stack developer who cut his teeth on frontend — now building fintech tools by day and wiring up AI agents by night. Certified vibe coder, professional bug whisperer, running on chai and way too many browser tabs. Mid-level title, senior-level caffeine intake. 🚀
 
 ### 🚀 What I'm doing
 
-- 🏦 Building fintech backoffice tooling (loan management + merchant portal) at Microvision
+- 🏦 Building fintech backoffice tooling (loan management + merchant portal) as a mid-level front-end dev
 - 🤖 Shipped an AI QA agent (Playwright + Claude orchestration) that tests web apps before they reach clients
-- 🖥️ Moving into infra/DevOps — AWS, CI/CD, server security, managing a shared production server
+- 🖥️ Leveling up into infra/DevOps — AWS, CI/CD, server security
 - 🎨 Run **Deepy Creations** — a freelance studio building sites/systems for small businesses
 - 🌱 Into game dev and the Kenyan creative economy on the side
 
@@ -39,7 +39,7 @@ Full stack software developer. Currently a **mid-level front-end developer** at 
 
 - **Pegg Entertainment Africa** — streaming platform, React/TS/Vite, Paystack pay-per-view → [peggentertainment.africa](https://peggentertainment.africa)
 - **karibuschools.com** — WordPress site, managed end-to-end → [karibuschools.com](https://karibuschools.com)
-- Fintech backoffice & merchant portal modules at Microvision (proprietary, private repos)
+- Fintech backoffice & merchant portal modules (proprietary, private repos)
 - Freelance builds via Deepy Creations for local garages & an accounting firm (in progress)
 
 ### 📊 Stats
